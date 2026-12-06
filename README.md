@@ -56,7 +56,7 @@ Documentación detallada sobre el funcionamiento, arquitectura y evolución del 
 Este proyecto es de código abierto y se rige por los siguientes documentos:
 
 - 📜 [**LICENSE**](07.%20LICENSE) *(Versión oficial vinculante / Binding official version)*
-- 📜 [**Licencia Español**](08.%20Licencia_Español.md) *(Traducción meramente informativa)*
+- 📜 [**Licencia Español**](08.%20Licencia_Español.md) *(Traducción meramente informativa de la GNU GPL v3)*
 - ⚖️ [**Jurisdiction**](09.%20Jurisdiction.md) / [**Jurisdicción Español**](10.%20Jurisdiccion_Español.md)
 
 ---
