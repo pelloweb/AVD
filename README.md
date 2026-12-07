@@ -76,4 +76,17 @@ El proyecto cuenta con una web oficial desplegada mediante GitHub Pages.
 - 🌍 [**Sitio Oficial (ES)**](18.%20Sitio_Oficial.md) — Información sobre la presencia web del proyecto.  
 - 💻 [**Código fuente de la web**](docs/) — Archivos HTML, CSS y JS de GitHub Pages.
 
+## 📜 Licencia
+
+Este proyecto está licenciado bajo la **GNU General Public License v3.0 (GPL v3)**.
+
+- Titular de los derechos: **pelloweb** (2026)
+- Texto oficial en inglés: [LICENSE](LICENSE) / [07.LICENSE.md](07.LICENSE.md)
+- Versión en español: [08.Licencia_Español.md](08.Licencia_Español.md)
+
+### ¿Qué significa esto?
+
+- ✅ Puedes usar, modificar y distribuir este proyecto libremente.
+- ⚠️ Cualquier obra derivada debe mantener la misma licencia GPL v3 (efecto *copyleft*).
+- 📖 Consulta los archivos de licencia para los términos completos.
 ---
