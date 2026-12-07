@@ -56,7 +56,7 @@ Documentación detallada sobre el funcionamiento, arquitectura y evolución del 
 
 Este proyecto es de código abierto y se rige por los siguientes documentos:
 
-- 📜 [07. LICENSE](07.%20LICENSE) *(Versión oficial vinculante / Binding official version)*
+- 📜 [07. LICENSE.md](07.%20LICENSE.md) *(Versión oficial vinculante / Binding official version)*
 - 📜 [08. Licencia_Español.md](08.%20Licencia_Español.md) *(Traducción meramente informativa de la GNU GPL v3)*
 - ⚖️ [Jurisdiction](09.%20Jurisdiction.md) / [Jurisdicción Español](10.%20Jurisdiccion_Español.md)
 
@@ -84,7 +84,7 @@ El proyecto cuenta con una web oficial desplegada mediante GitHub Pages.
 Este proyecto está licenciado bajo la **GNU General Public License v3.0 (GPL v3)**.
 
 - **Titular de los derechos:** pelloweb (2026)
-- **Texto oficial en inglés:** [LICENSE](LICENSE) / [07. LICENSE](07.%20LICENSE)
+- **Texto oficial en inglés:** [LICENSE](LICENSE) / [07. LICENSE.md](07.%20LICENSE.md)
 - **Versión en español:** [08. Licencia_Español.md](08.%20Licencia_Español.md)
 
 ### ¿Qué significa esto?
