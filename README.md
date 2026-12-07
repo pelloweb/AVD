@@ -1,20 +1,21 @@
-# 📘 AVD — Adaptive Visual Dynamics  
-### *Estándar técnico emergente para interfaces digitales accesibles*
+# 📘 AVD — Adaptive Visual Dynamics
+*Estándar técnico emergente para interfaces digitales accesibles*
 
-> **🌐 Sitio Web Oficial / Official Website:**  
-> 👉 [https://pelloweb.github.io/AVD/](https://pelloweb.github.io/AVD/)
+🌐 **Sitio Web Oficial / Official Website:**  
+👉 [https://pelloweb.github.io/AVD/](https://pelloweb.github.io/AVD/)
 
 ---
 
 ## 📑 Tabla de contenidos — Table of Contents
-1. [📘 Introducción — Introduction](#-introducción--introduction)  
-2. [📂 Documentación Central — Core Documentation](#-documentación-central--core-documentation)  
-3. [📄 Especificaciones Técnicas — Technical Specifications](#-especificaciones-técnicas--technical-specifications)  
-4. [⚖️ Marco Legal — Legal Framework](#️-marco-legal--legal-framework)  
-5. [🗺️ Roadmap y Trabajo Futuro — Roadmap & Future Work](#️-roadmap-y-trabajo-futuro--roadmap--future-work)  
-6. [🌐 Sitio Web del Proyecto — Project Website](#-sitio-web-del-proyecto--project-website)  
-7. [🤖 Transparencia y Uso de IA — Transparency & AI Usage](#-transparencia-y-uso-de-ia--transparency--ai-usage)  
-8. [🧩 Contribuciones — Contributions](#-contribuciones--contribuciones)
+
+- [📘 Introducción — Introduction](#-introducción--introduction)
+- [📂 Documentación Central — Core Documentation](#-documentación-central--core-documentation)
+- [📄 Especificaciones Técnicas — Technical Specifications](#-especificaciones-técnicas--technical-specifications)
+- [⚖️ Marco Legal — Legal Framework](#️-marco-legal--legal-framework)
+- [🗺️ Roadmap y Trabajo Futuro — Roadmap & Future Work](#️-roadmap-y-trabajo-futuro--roadmap--future-work)
+- [🌐 Sitio Web del Proyecto — Project Website](#-sitio-web-del-proyecto--project-website)
+- [🤖 Transparencia y Uso de IA — Transparency & AI Usage](#-transparencia-y-uso-de-ia--transparency--ai-usage)
+- [🧩 Contribuciones — Contributions](#-contribuciones--contribuciones)
 
 ---
 
@@ -34,8 +35,8 @@ El proyecto mantiene una documentación completa, sincronizada y bilingüe.
 
 | Idioma | Documento Principal | Notas de la Versión (v1.0) | Registro de Cambios |
 | :--- | :--- | :--- | :--- |
-| 🇬🇧 **English** | [README.md](README.md) | [Release Notes.md](15.%20Release%20Notes.md) | [CHANGELOG.md](11.%20CHANGELOG.md) |
-| 🇪🇸 **Español** | [LEEME.md](02.%20LEEME.md) | [Notas de Lanzamiento.md](16.%20Notas%20de%20Lanzamiento.md) | [Registro de Cambios.md](12.%20Registro%20de%20Cambios.md) |
+| 🇬🇧 English | [README.md](README.md) | [Release Notes.md](15.%20Release%20Notes.md) | [CHANGELOG.md](11.%20CHANGELOG.md) |
+| 🇪🇸 Español | [LEEME.md](02.%20LEEME.md) | [Notas de Lanzamiento.md](16.%20Notas%20de%20Lanzamiento.md) | [Registro de Cambios.md](12.%20Registro%20de%20Cambios.md) |
 
 ---
 
@@ -43,10 +44,10 @@ El proyecto mantiene una documentación completa, sincronizada y bilingüe.
 
 Documentación detallada sobre el funcionamiento, arquitectura y evolución del estándar.
 
-- 🇬🇧 [AVD Technical Sheet — Full Technical Document](03.%20AVD%20Technical%20Sheet%20-%20Full%20Technical%20Document.md)  
-- 🇪🇸 [Ficha Técnica AVD](04.%20Ficha_Tecnica_AVD.md)  
-- 🇬🇧 [AVD Algorithm](05.%20Algorithm_AVD.md)  
-- 🇪🇸 [Algoritmo AVD](06.%20Algoritmo_AVD.md)  
+- 🇬🇧 [AVD Technical Sheet — Full Technical Document](03.%20AVD%20Technical%20Sheet%20-%20Full%20Technical%20Document.md)
+- 🇪🇸 [Ficha Técnica AVD](04.%20Ficha_Tecnica_AVD.md)
+- 🇬🇧 [AVD Algorithm](05.%20Algorithm_AVD.md)
+- 🇪🇸 [Algoritmo AVD](06.%20Algoritmo_AVD.md)
 - 🔄 [Estructura del Repositorio (Auto-actualizada)](DIRECTORY_TREE.md)
 
 ---
@@ -55,15 +56,15 @@ Documentación detallada sobre el funcionamiento, arquitectura y evolución del 
 
 Este proyecto es de código abierto y se rige por los siguientes documentos:
 
-- 📜 [**LICENSE**](07.%20LICENSE) *(Versión oficial vinculante / Binding official version)*
-- 📜 [**Licencia Español**](08.%20Licencia_Español.md) *(Traducción meramente informativa de la GNU GPL v3)*
-- ⚖️ [**Jurisdiction**](09.%20Jurisdiction.md) / [**Jurisdicción Español**](10.%20Jurisdiccion_Español.md)
+- 📜 [07. LICENSE](07.%20LICENSE) *(Versión oficial vinculante / Binding official version)*
+- 📜 [08. Licencia_Español.md](08.%20Licencia_Español.md) *(Traducción meramente informativa de la GNU GPL v3)*
+- ⚖️ [Jurisdiction](09.%20Jurisdiction.md) / [Jurisdicción Español](10.%20Jurisdiccion_Español.md)
 
 ---
 
 ## 🗺️ Roadmap y Trabajo Futuro — Roadmap & Future Work
 
-- 🇬🇧 [Future work AVD](13.%20Future%20work%20AVD.md) — Planned development lines.  
+- 🇬🇧 [Future work AVD](13.%20Future%20work%20AVD.md) — Planned development lines.
 - 🇪🇸 [Continuidad AVD](14.%20Continuidad_AVD.md) — Líneas de desarrollo previstas.
 
 ---
@@ -72,21 +73,4 @@ Este proyecto es de código abierto y se rige por los siguientes documentos:
 
 El proyecto cuenta con una web oficial desplegada mediante GitHub Pages.
 
-- 🌍 [**Website (EN)**](17.%20Website.md) — Information about the project's web presence.  
-- 🌍 [**Sitio Oficial (ES)**](18.%20Sitio_Oficial.md) — Información sobre la presencia web del proyecto.  
-- 💻 [**Código fuente de la web**](docs/) — Archivos HTML, CSS y JS de GitHub Pages.
-
-## 📜 Licencia
-
-Este proyecto está licenciado bajo la **GNU General Public License v3.0 (GPL v3)**.
-
-- Titular de los derechos: **pelloweb** (2026)
-- Texto oficial en inglés: [LICENSE](LICENSE) / [07.LICENSE.md](07.LICENSE.md)
-- Versión en español: [08.Licencia_Español.md](08.Licencia_Español.md)
-
-### ¿Qué significa esto?
-
-- ✅ Puedes usar, modificar y distribuir este proyecto libremente.
-- ⚠️ Cualquier obra derivada debe mantener la misma licencia GPL v3 (efecto *copyleft*).
-- 📖 Consulta los archivos de licencia para los términos completos.
----
+- 🌍 [Website (EN)](17.%20
