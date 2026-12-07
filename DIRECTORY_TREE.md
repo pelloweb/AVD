@@ -1,6 +1,6 @@
 # 📁 Estructura del Repositorio / Repository Structure
 
-_Actualizado automáticamente el 2026-12-07 12:05 UTC_
+_Actualizado automáticamente el 2026-12-07 12:13 UTC_
 
 ```
 .
@@ -15,7 +15,7 @@ _Actualizado automáticamente el 2026-12-07 12:05 UTC_
 |-- 04. Ficha_Tecnica_AVD.md
 |-- 05. Algorithm_AVD.md
 |-- 06. Algoritmo_AVD.md
-|-- 07. LICENSE
+|-- 07. LICENSE.md
 |-- 08. Licencia_Español.md
 |-- 09. Jurisdiction.md
 |-- 10. Jurisdiccion_Español.md
