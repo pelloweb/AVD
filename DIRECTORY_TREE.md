@@ -1,6 +1,6 @@
 # 📁 Estructura del Repositorio / Repository Structure
 
-_Actualizado automáticamente el 2026-12-09 19:29 UTC_
+_Actualizado automáticamente el 2026-12-09 19:31 UTC_
 
 ```
 .
