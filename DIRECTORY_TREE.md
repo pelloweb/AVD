@@ -1,6 +1,6 @@
 # 📁 Estructura del Repositorio / Repository Structure
 
-_Actualizado automáticamente el 2026-12-07 12:26 UTC_
+_Actualizado automáticamente el 2026-12-09 18:48 UTC_
 
 ```
 .
@@ -27,8 +27,9 @@ _Actualizado automáticamente el 2026-12-07 12:26 UTC_
 |-- 16. Notas de Lanzamiento.md
 |-- 17. Website.md
 |-- 18. Sitio Oficial.md
+|-- 19. PVD_Pre_Check.md
 |-- LICENSE
 `-- README.md
 
-2 directories, 24 files
+2 directories, 25 files
 ```
