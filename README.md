@@ -40,15 +40,16 @@ El proyecto mantiene una documentación completa, sincronizada y bilingüe.
 
 ---
 
-## 📄 Especificaciones Técnicas — Technical Specifications
+📄 Especificaciones Técnicas — Technical Specifications
 
 Documentación detallada sobre el funcionamiento, arquitectura y evolución del estándar.
 
-- 🇬🇧 [AVD Technical Sheet — Full Technical Document](03.%20AVD%20Technical%20Sheet%20-%20Full%20Technical%20Document.md)
-- 🇪🇸 [Ficha Técnica AVD](04.%20Ficha_Tecnica_AVD.md)
-- 🇬🇧 [AVD Algorithm](05.%20Algorithm_AVD.md)
-- 🇪🇸 [Algoritmo AVD](06.%20Algoritmo_AVD.md)
-- 🔄 [Estructura del Repositorio (Auto-actualizada)](DIRECTORY_TREE.md)
+🇬🇧 [AVD Technical Sheet — Full Technical Document](03.%20AVD%20Technical%20Sheet%20-%20Full%20Technical%20Document.md)
+🇪🇸 [Ficha Técnica AVD](04.%20Ficha_Tecnica_AVD.md)
+🛡️ [PVD Pre-Check — Capa 0 de cumplimiento PRL](19.%20PVD_Pre_Check.md)
+🇬🇧 [AVD Algorithm](05.%20Algorithm_AVD.md)
+🇪🇸 [Algoritmo AVD](06.%20Algoritmo_AVD.md)
+🔄 [Estructura del Repositorio (Auto-actualizada)](DIRECTORY_TREE.md)
 
 ---
 
