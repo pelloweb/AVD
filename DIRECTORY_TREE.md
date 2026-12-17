@@ -1,6 +1,6 @@
 # 📁 Estructura del Repositorio / Repository Structure
 
-_Actualizado automáticamente el 2026-12-09 19:31 UTC_
+_Actualizado automáticamente el 2026-12-17 10:34 UTC_
 
 ```
 .
@@ -9,7 +9,7 @@ _Actualizado automáticamente el 2026-12-09 19:31 UTC_
 |   |-- style.css
 |   `-- theme.js
 |-- .gitignore
-|-- 01. README_legacy.md
+|-- 01. README.md
 |-- 02. LEEME.md
 |-- 03. AVD Technical Sheet - Full Technical Document.md
 |-- 04. Ficha_Tecnica_AVD.md
